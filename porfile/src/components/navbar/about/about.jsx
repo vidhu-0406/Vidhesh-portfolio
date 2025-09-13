@@ -15,8 +15,8 @@ const About = () => {
             </div>
             <div className="about-right">
                 <div className="about-para">
-                    <p>I'm a passionate front-end developer with a strong focus on UI/UX design.  </p>
-                    <p>I love building responsive, user-friendly web interfaces using React and modern web technologies.</p>
+                    <p>Hi, I’m Vidhesh </p>
+                    <p>A UI/UX Designer and React Developer who turns ideas into engaging, responsive, and user-friendly digital experiences.”</p>
                     </div>
                     <div className="about-skills">
                         <div className="about-skill"><p>UI/UX</p><hr style={{width:"60%"}}/></div>
@@ -27,11 +27,11 @@ const About = () => {
             </div>
         </div>
         <div className="about-achieve">
-            <div className="about-achieved">
+            {/* <div className="about-achieved">
                 <h1>2</h1>
                 <p>Years of Experience</p>
-            </div>
-            <hr />
+            </div> */}
+            {/* <hr /> */}
               <div className="about-achieved">
                 <h1>3</h1>
                 <p>Projects Compeleted</p>

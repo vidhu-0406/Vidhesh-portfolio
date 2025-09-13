@@ -12,19 +12,19 @@ const Navbar = () => {
       <ul className="nav-menu">
         <li onClick={() => setMenu("home")}>
           <a href="#home"><p>Home</p></a>
-          {menu === "home" && <img src={nav_underline} alt='underline' />}
+          {/* {menu === "home" && <img src={nav_underline} alt='underline' />} */}
         </li>
         <li onClick={() => setMenu("about")}>
           <a href="#about"><p>About me</p></a>
-          {menu === "about" && <img src={nav_underline} alt='underline' />}
+          {/* {menu === "about" && <img src={nav_underline} alt='underline' />} */}
         </li>
         <li onClick={() => setMenu("services")}>
           <a href="#services"><p>Services</p></a>
-          {menu === "services" && <img src={nav_underline} alt='underline' />}
+          {/* {menu === "services" && <img src={nav_underline} alt='underline' />} */}
         </li>
         <li onClick={() => setMenu("contact")}>
           <a href="#contact"><p>Contact</p></a>
-          {menu === "contact" && <img src={nav_underline} alt='underline' />}
+          {/* {menu === "contact" && <img src={nav_underline} alt='underline' />} */}
         </li>
       </ul>
       <div className="nav-connect">Connect with me</div>

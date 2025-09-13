@@ -48,13 +48,16 @@
 .contact_details{
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 3em;
     color: #d8d8d8;
     font-size: 22px;
+    align-items: start;
+    margin-top: 20px;
 }
 .contact_detail{
     display: flex;
-    flex-direction: column;
+
+    /* flex-direction: column; */
     align-items: start;
     gap: 30px;
 
@@ -104,10 +107,12 @@
     margin-bottom: 50px;
     cursor: pointer;
     transition: 0.3s;
+    font-weight: 300;
     
 
 }
 .contact_submit:hover{
     transform: scale(1.1);
     transition: 0.3s;
+    
 }

@@ -36,11 +36,11 @@ const contact = () => {
       <div className="contact_section">
         <div className="contact_left">
           <h1>Lets Talk</h1>
-          <p>I'm currently avaliable to take on new projects, so feel free to send me a message about anything that you want me to work on. You can contact anytime.</p>
+          <p>Currently available for new projects — let’s connect and create something amazing together.</p>
           <div className="contact_details">
             <div className="contact_detail">
-              <img src="" alt="" />
-               <img src={mail_icon} alt="" />< p>vidheshdhanasekran0406@gmail.com</p>
+              
+               <img src={mail_icon} alt="" />< p>vidheshdhanasekar@gmail.com</p>
             </div>
             <div className="contact_detail">
              <img src={call_icon} alt="" /><p>+91 8122060406</p>

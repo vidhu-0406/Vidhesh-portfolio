@@ -73,9 +73,11 @@
     font-weight: 700;
     background: linear-gradient(267deg,rgb(218, 94, 6) 0.36%,rgb(10, 154, 171) 102.06%);
     background-clip: text;
+    display: flex;
     justify-content: center;
     -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent; 
+    -webkit-text-fill-color: transparent;
+    align-items: center; 
 
 }
 .about-achieved p{
